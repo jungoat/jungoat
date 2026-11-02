@@ -27,7 +27,7 @@
 ## 📜 Qualification
 
 - **[빅데이터분석기사](https://www.q-net.or.kr)**, 2025.07
-
+- LG Aimers 9기
 ---
 
 ## 🔗 Links
